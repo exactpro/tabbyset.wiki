@@ -33,7 +33,7 @@ It is not necessary to update the old code, as our `Csv1Reader` and `Csv1Writer`
 
 The legacy "Symbol" slot was removed from CSV1, and now we have ID slot on its place.
 
-![image](uploads/908d4d1b9974fa9085c86ad088a556de/image.png)
+![image](https://github.com/user-attachments/assets/d700c407-6799-4622-9c1a-f6729a0d430a)
 
 In general, `Csv1Reader` detects incorrect ID and replaces it during processing. The replacing ID uses an algorithm, ensuring the same ID for the same test case every reading. However, it is recommended to migrate the old CSV1 files in order to keep tests' IDs in the case of changes.
 
