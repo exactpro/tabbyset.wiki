@@ -2,8 +2,6 @@
 
 In the latest TabbySet update, we introduced IDs within `TestCase` model and CSV1 format.
 
-This page describes the essentials connected to https://gitlab.exactpro.com/vivarium/model-dev/gx-core-components-repository/-/issues/78
-
 ## What was changed
 
 We did our best to make the migration process as smooth as possible, so the changes are minimal.
